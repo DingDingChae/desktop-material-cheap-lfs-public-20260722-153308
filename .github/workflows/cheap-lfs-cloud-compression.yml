@@ -27,4 +27,4 @@ jobs:
         with:
           fetch-depth: 0
       - name: Compress and adopt verified side assets
-        uses: Ding-Ding-Projects/desktop-material/.github/actions/cheap-lfs-cloud-compression@962380bdb66e1e8225122bfa08793022d99c6c50
+        uses: Ding-Ding-Projects/desktop-material/.github/actions/cheap-lfs-cloud-compression@16983c59d702d9e6fa49d2ac4fa4b35c415e9190
